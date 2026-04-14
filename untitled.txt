@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vamshi Page</title>
+</head>
+
+<body style="background: linear-gradient(to right, #4facfe, #00f2fe); text-align:center; font-family: Arial; color:white;">
+
+    <h1>🔥 Welcome Vamshi 🔥</h1>
+    
+    <p>Idi naa kotha stylish website 😎</p>
+
+    <hr style="width:50%;">
+
+    <h2>About Me</h2>
+    <p>Nenu YouTube channel create chesthunna 🔥</p>
+
+    <h2>My Channel</h2>
+    <p>Telugu Trending & Gaming Content 🎮</p>
+
+    <button onclick="alert('Welcome to my page 😍')" 
+    style="padding:10px 20px; font-size:16px; border:none; border-radius:10px; background-color:yellow; cursor:pointer;">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <footer>
+        <p>© 2026 Vamshi</p>
+    </footer>
+
+</body>
+</html>
